@@ -1,0 +1,45 @@
+{
+  "title": "unidad1_crucigrama",
+  "author": "Daniel Emiliano Mendoza Jiménez (Programmer)",
+  "date": "3/01/26",
+  "areaCodes": [
+    "mus",
+    "ef"
+  ],
+  "areas": {
+    "es": "Música, Educación física"
+  },
+  "levelCodes": [
+    "BTX"
+  ],
+  "levels": {
+    "es": "Bachillerato (16-18)"
+  },
+  "description": {
+    "es": "Es un crucigrama para evaluar estos conocimientos de la Unidad Didáctica 1"
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "cover": "basket_1.jpg",
+  "mainFile": "unidad1_crucigrama.jclic",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 5,
+  "totalSize": 47726,
+  "files": [
+    "basket_1.jpg",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "project-thumb.jpg",
+    "project.json",
+    "unidad1_crucigrama.jclic",
+    "unidad1_crucigrama.jclic.js"
+  ]
+}
